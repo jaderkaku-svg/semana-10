@@ -1,0 +1,10 @@
+1. ¿Qué 2 tareas del backlog harías primero?**
+
+ Registrar una incidencia.
+Recibir una alerta en Telegram.
+
+2. ¿Por qué son las más importantes?**
+Porque permiten reportar los casos y avisar de inmediato al equipo para iniciar la atención.
+
+3. ¿Qué significa para ti que una tarea esté “terminada”?**
+Que fue desarrollada, probada y funciona correctamente según lo solicitado.

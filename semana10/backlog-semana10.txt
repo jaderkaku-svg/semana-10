@@ -1,0 +1,5 @@
+Como ciudadano quiero adjuntar fotografías y la ubicación de la incidencia para aportar evidencia más completa del caso.
+Como ciudadano quiero consultar el estado de mi reporte para conocer el avance de la gestión realizada.
+Como coordinador quiero asignar un reporte a un miembro del equipo para distribuir las tareas de atención de manera organizada.
+Como miembro del equipo quiero actualizar el estado de un reporte (pendiente, en proceso o resuelto) para mantener informados a los responsables y ciudadanos.
+Como administrador quiero generar un informe con las incidencias registradas para analizar tendencias y apoyar la toma de decisiones.
